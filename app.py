@@ -167,6 +167,10 @@ class LightbotConfig(BaseModel):
     contexto: str
     modelo: str
     historial: int
+    # Nombre que muestra el widget en su encabezado y primer mensaje del chat. Opcionales:
+    # si no vienen, el widget usa sus textos por defecto.
+    nombre: Optional[str] = None
+    mensaje_inicial: Optional[str] = None
 
 class ContextlightConfig(BaseModel):
     contexto: str
